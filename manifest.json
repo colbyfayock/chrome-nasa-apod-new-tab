@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "NASA Image of the Day",
+  "version": "1.0",
+  "description": "Shows NASA's Astronomy Picture of the Day on every new tab.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://api.nasa.gov/*",
+    "https://apod.nasa.gov/*"
+  ]
+}

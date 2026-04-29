@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASA Image of the Day</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div id="loading"></div>
+  <div id="error" hidden></div>
+  <div id="api-key-prompt" hidden>
+    <p>Get a free API key from <a href="https://api.nasa.gov" target="_blank">api.nasa.gov</a> for higher rate limits.</p>
+    <form id="api-key-form">
+      <input type="text" id="api-key-input" placeholder="Paste your API key" autocomplete="off">
+      <button type="submit">Save</button>
+    </form>
+  </div>
+  <div id="content" hidden>
+    <img id="apod-image" alt="">
+    <div id="info">
+      <h1 id="title"></h1>
+      <p id="date"></p>
+    </div>
+  </div>
+  <script src="newtab.js"></script>
+</body>
+</html>
